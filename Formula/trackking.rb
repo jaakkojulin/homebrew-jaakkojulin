@@ -2,23 +2,23 @@
 class Trackking < Formula
   desc "Terminal music tracker with sample, analog and FM instruments"
   homepage "https://github.com/jaakkojulin/trackking"
-  version "0.2.3"
+  version "0.2.4"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/jaakkojulin/trackking/releases/download/v0.2.3/trackking-0.2.3-aarch64-apple-darwin.tar.gz"
-    sha256 "bbb4122e853b5c17f669012033bbc95c4eefdfc654623f42a51eed9d027c3071"
+    url "https://github.com/jaakkojulin/trackking/releases/download/v0.2.4/trackking-0.2.4-aarch64-apple-darwin.tar.gz"
+    sha256 "0eca51c934858fffedb51f8544681bca156f68b9ecebe52c52b232e9ba76a8aa"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jaakkojulin/trackking/releases/download/v0.2.3/trackking-0.2.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5a5be227874ccd5e20789d0ed22739996be3221d27c34291ca957b3522cfc604"
+      url "https://github.com/jaakkojulin/trackking/releases/download/v0.2.4/trackking-0.2.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c406a5430325295ad933e2a67d5d4182296f9bfa9d93e6d3a5e5ced25b8ceeaf"
     end
     on_intel do
-      url "https://github.com/jaakkojulin/trackking/releases/download/v0.2.3/trackking-0.2.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9d9001a0e57c0670586dea2e4c9a2fe673c471efc96e2eeb7d786bc2bfdc4bcf"
+      url "https://github.com/jaakkojulin/trackking/releases/download/v0.2.4/trackking-0.2.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7c4df6178d0f31262c2c11b7637e68d0dabde7e111b9e961f38a5ee5bb6e636a"
     end
   end
 
